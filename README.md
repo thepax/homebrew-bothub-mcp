@@ -25,8 +25,10 @@ pulled by Homebrew.
 
 ## Configuration
 
-The server does not read `.env` files or command-line arguments; it takes
-its configuration from the environment of the MCP client that spawns it.
+The server does not read `.env` files; `--version` and `--help` are the only
+command-line arguments it accepts, and any other argument is rejected with
+exit code 2. It takes its configuration from the environment of the MCP
+client that spawns it.
 The required variables are `BOTHUB_MCP_KEY` (BotHub developer key),
 `BOTHUB_MCP_STORAGE_DIR` (absolute storage directory) and
 `BOTHUB_MCP_HTTP_PORT` (loopback web UI port); see the
