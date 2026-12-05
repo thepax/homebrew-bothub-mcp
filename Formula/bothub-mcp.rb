@@ -1,7 +1,7 @@
 class BothubMcp < Formula
   desc "MCP server for BotHub: image and music generation with local preparation and explicit paid execution"
   homepage "https://gitlab.com/thepax/bothub-mcp"
-  version "1.18.0"
+  version "1.18.1"
   license "AGPL-3.0-only"
 
   # Releases publish prebuilt archives with permanent download links:
@@ -10,13 +10,13 @@ class BothubMcp < Formula
   # amd64 linux — fall back to building the release tag from source.
   if OS.mac? && Hardware::CPU.arm?
     url "https://gitlab.com/thepax/bothub-mcp/-/releases/v#{version}/downloads/bothub-mcp-v#{version}-darwin-arm64.tar.gz"
-    sha256 "4127c8e589b52c226330e468161f4a0136afe13a1d7b9e6b4e72422f643a47ce"
+    sha256 "c236701231e1e167f5a68845a8bc341bd7116a5ee44356529c0fbfe0688fdaf2"
   elsif OS.linux? && Hardware::CPU.arm?
     url "https://gitlab.com/thepax/bothub-mcp/-/releases/v#{version}/downloads/bothub-mcp-v#{version}-linux-arm64.tar.gz"
-    sha256 "f360746b5d2a0c2827694d1f7b84f24c89bd1e1540c185f9f0581347f5f63909"
+    sha256 "914f2c999f721d0b0e7122293065b0903b44cc7d40d90a7a309378b9a0b0d281"
   else
     url "https://gitlab.com/thepax/bothub-mcp/-/archive/v#{version}/bothub-mcp-v#{version}.tar.gz"
-    sha256 "48f7ca5afa2d4cac74058dceb2ef30e61ea0a0890928df9fa600b106b8564d47"
+    sha256 "745938162a2bf0072772b47f9e45c9aba05f07c53306e6769467d206b5cc95e6"
     depends_on "go" => :build
   end
 
